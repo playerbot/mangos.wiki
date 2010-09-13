@@ -19,7 +19,7 @@ Become a Playerbot Contributer
 # create account at: http://github.com
 # request contributer access on the forum (post your username)
 # make sure you upload your public key on github
-git clone git@github.comlayerbot/mangos.git
+git clone git@github.com:playerbot/mangos.git
 
 # follow this guide
 # http://github.com/guides/tell-git-your-user-name-and-email-address
