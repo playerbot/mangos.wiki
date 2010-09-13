@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+        "mangos's mangos wiki":/mangos/mangos
+        for more information.
