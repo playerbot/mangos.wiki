@@ -1,3 +1,7 @@
 This is a forked repository. Have a look at
         "mangos's mangos wiki":/mangos/mangos
         for more information.
+
+Also See
+http://getmangos.com/community/showthread.php?p=72907#post72907
+For more info.
