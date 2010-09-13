@@ -95,7 +95,7 @@ The 'survey' command provides the means for bot(s) to detect gameobjects in the 
 can be used to detect available gameobjects local to a single bot, or more effectively 
 (wider area) those for a party of bots.
 
-Suggestion: setup the 'survey' command as an assigned macro button, on the client 
+Suggestion: setup the 'survey' command as an assigned macro button. 
 (e.g /p survey). You can then quickly refresh the gameobject list.
 
 Gameobject list <GAMEOBJECT LINK> (Currently bots can only interact with ore, herb and
