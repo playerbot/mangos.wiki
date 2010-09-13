@@ -87,9 +87,9 @@ Gameobject interaction with bots:
 =================================
 
 The bot(s) can now interact with gameobjects. This is particularly useful, in order to
-complete 'gather' type quests (e.g Milly's harvest in Northshire). The bot(s) can also now,
-harvest 'ore deposits' and 'herbs'. Three new commands have been introduced 'survey',
-'find' & 'get', to facilitate this new feature.
+complete 'gather' type quests. The bot(s) can also now, harvest 'ore deposits' and 'herbs'. 
+Three new commands have been introduced 'survey','find' & 'get', to facilitate this new 
+feature.
 
 The 'survey' command provides the means for bot(s) to detect gameobjects in the world. It 
 can be used to detect available gameobjects local to a single bot, or more effectively 
