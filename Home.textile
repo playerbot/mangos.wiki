@@ -45,6 +45,11 @@ git commit -a -m "this is what I did"
 # to push your changes upstream so everyone can access them
 git push
 
+# to view the diff between regular mangos and playerbot
+# This is useful to make sure you didn't create source modifications to the mangos code that are not playerbot related.
+# commiters should make sure the changes they push relate to playerbot only. Don't include other things like scriptdev2, etc.
+git diff mangos/master
+
 # post what you did on the mangos playerbot thread
 
 Playerbot In Game Commands
