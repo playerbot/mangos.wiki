@@ -21,8 +21,8 @@ Become a Playerbot Contributer
 # make sure you upload your public key on github
 git clone git@github.comlayerbot/mangos.git
 
-# see http://github.com/guides/tell-git-yo...-email-address
-# for info on configuring git (make sure you tell git your github.token)
+# follow this guide
+# http://github.com/guides/tell-git-your-user-name-and-email-address
 
 # add regular mangos repository so we can keep our Playerbot branch up to date
 # with the latest mangos
