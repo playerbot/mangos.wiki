@@ -12,8 +12,11 @@ and repair and train your bot.
 
 Merging Playerbot fork with Existing Mangos
 ===========================================
-The playerbot code is presently supported on the following site:
-git pull git://github.com/blueboy/mangos.git master
+The playerbot release code is presently supported on the following site:
+git pull git://github.com/playerbot/mangos.git master
+
+The playerbot development code is presently supported on the following site:
+git pull git://github.com/blueboy/portal.git master
 
 Become a Playerbot Contributer
 ==============================
