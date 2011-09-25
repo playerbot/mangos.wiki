@@ -1,0 +1,2 @@
+=== Platform support ===
+Playerbot code is available for Windows (32-bit and 64-bit), and all platforms where GCC 4.3 and the autoconf toolchain is available.
