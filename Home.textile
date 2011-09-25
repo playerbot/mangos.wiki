@@ -1,5 +1,4 @@
-<pre>
-What it is:
+h1. What it is
 
 Playerbot lets you add another character from your account as a bot that you
 can control and which will hopefully help you. Only characters from your
@@ -105,5 +104,3 @@ To use or equip items for your bot say:
 If you inspect your bot, your bot will tell you what items you have in your
 inventory that you can equip. To create a link in the chat window, hold the
 shift key and press the left mouse button when clicking the link.
-
-</pre>
