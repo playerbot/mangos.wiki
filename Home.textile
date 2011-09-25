@@ -8,3 +8,5 @@ The bots assist in all aspects of normal game play, combat, trading, questing an
 * "Guide to building Playerbot":https://github.com/playerbot/mangos/wiki/Guide-to-build-Playerbot
 
 * "Guide to using Playerbot":https://github.com/playerbot/mangos/wiki/Guide-to-use-Playerbot
+
+* "Playerbot Development":https://github.com/playerbot/mangos/wiki/Develop-Playerbot
