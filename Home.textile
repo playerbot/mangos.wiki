@@ -1,13 +1,9 @@
-h1. What it is
+h1. What is Playerbot
 
-Playerbot lets you add another character from your account as a bot that you
-can control and which will hopefully help you. Only characters from your
-account can be used, so you can have a maximum of 9 bots at one time.
+The "Playerbot Project":http://getmangos.com/community/topic/16235/playerbot/ is a core modification, that supports the MaNGOS project.
 
-Bots will only use abilities that they have - for example, a priest will only
-use the renew spell if it has been trained. Also, bot's equipment will lose
-durability like any other character. So every so often you'll need to log in
-and repair and train your bot.
+It lets you add additional characters from your account (normally upto 9), as bots that you control.
+The bots assist in all aspects of normal game play, combat, trading, questing and much much more....
 
 Merging Playerbot fork with Existing Mangos
 ===========================================
