@@ -5,6 +5,6 @@ The "Playerbot Project":http://getmangos.com/community/topic/16235/playerbot/ is
 It lets you add additional characters from your account (normally upto 9), as bots that you control.
 The bots assist in all aspects of normal game play, combat, trading, questing and much much more....
 
-* "Guide to build Playerbot":https://github.com/playerbot/mangos/wiki/Guide-to-build-Playerbot
+* "Guide to building Playerbot":https://github.com/playerbot/mangos/wiki/Guide-to-build-Playerbot
 
 * "Guide to using Playerbot":https://github.com/playerbot/mangos/wiki/Guide-to-use-Playerbot
