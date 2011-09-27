@@ -1,7 +1,7 @@
 h2. Obtaining Playerbot Source Code
 
 
-Playerbot code is currently available for both "MaNGOS":https://github.com/mangos/mangos/master and "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master cores.
+Playerbot code is currently available for both "MaNGOS":https://github.com/mangos/mangos/tree/master and "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master cores.
 
 
 h3. Release Code (master branch)
