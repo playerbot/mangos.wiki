@@ -32,7 +32,7 @@ This code is generally available for testing (full support provided)
 
 h3. Alpha Development Code
 
-In addition to the Beta Test Code master branch, there are several branches that hold code in raw development. These represent the latest Playerbot ideas, and are not guaranteed (minimal support provided, feedback is for developer's information only). A full list of available branches can be obtained from:
+In addition to the Beta Test Code (master branch), there are several branches that hold code in raw development. These represent the latest Playerbot ideas, and are not guaranteed (minimal support provided, feedback is for developer's information only). A full list of available branches can be obtained from:
 
 * Playerbot for Mangos
 
