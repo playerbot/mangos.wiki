@@ -1,2 +1,45 @@
-=== Platform support ===
-Playerbot code is available for Windows (32-bit and 64-bit), and all platforms where GCC 4.3 and the autoconf toolchain is available.
+h2. Obtaining Playerbot Source Code
+
+
+Playerbot code is currently available for both "MaNGOS":https://github.com/mangos/mangos/master and "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master cores.
+
+
+h3. Release Code (master branch)
+
+* This is tried and tested code (full support provided)
+
+* Playerbot for MaNGOS
+
+* "git//github.com/playerbot/mangos.git":https://github.com/playerbot/mangoshttps://github.com/blueboy/portalzero/branches
+
+* Playerbot for MaNGOS Zero
+
+* Currently unavailable (Please use Beta Test Code).
+
+
+h3. Beta Test Code (master branch)
+
+* This code is generally available for testing (full support provided) 
+
+* Playerbot for MaNGOS
+
+* "git://github.com/blueboy/portal.git":https://github.com/blueboy/portal
+
+* Playerbot for MaNGOS Zero
+
+* "git://github.com/blueboy/portalzero.git":https://github.com/blueboy/portalzero
+
+
+**h3. Alpha Development Code
+
+** In addition to the Beta Test Code master branch, there are several branches that hold code in raw development. These represent the latest Playerbot ideas, and are not guaranteed (minimal support provided, feedback is for developer's information only). A full list of available branches can be obtained from:
+
+** Playerbot for Mangos
+
+** "Playerbot branches":https://github.com/blueboy/portal/branches
+
+** Playerbot for Mangos Zero
+
+** "Playerbot Zero branches":https://github.com/blueboy/portal/branches
+
+ 
