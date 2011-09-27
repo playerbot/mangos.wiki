@@ -10,7 +10,7 @@ This is tried and tested code (full support provided)
 
 * Playerbot for MaNGOS
 
-* "git//github.com/playerbot/mangos.git":https://github.com/playerbot/mangoshttps://github.com/blueboy/portalzero/branches
+* "git//github.com/playerbot/mangos.git":https://github.com/playerbot/mangos
 
 * Playerbot for MaNGOS Zero
 
