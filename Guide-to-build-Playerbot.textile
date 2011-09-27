@@ -30,16 +30,16 @@ This code is generally available for testing (full support provided)
 * "git://github.com/blueboy/portalzero.git":https://github.com/blueboy/portalzero
 
 
-**h3. Alpha Development Code
+*h3. Alpha Development Code
 
-** In addition to the Beta Test Code master branch, there are several branches that hold code in raw development. These represent the latest Playerbot ideas, and are not guaranteed (minimal support provided, feedback is for developer's information only). A full list of available branches can be obtained from:
+In addition to the Beta Test Code master branch, there are several branches that hold code in raw development. These represent the latest Playerbot ideas, and are not guaranteed (minimal support provided, feedback is for developer's information only). A full list of available branches can be obtained from:
 
-** Playerbot for Mangos
+* Playerbot for Mangos
 
-** "Playerbot branches":https://github.com/blueboy/portal/branches
+* "Playerbot branches":https://github.com/blueboy/portal/branches
 
-** Playerbot for Mangos Zero
+* Playerbot for Mangos Zero
 
-** "Playerbot Zero branches":https://github.com/blueboy/portal/branches
+* "Playerbot Zero branches":https://github.com/blueboy/portal/branches
 
  
