@@ -6,7 +6,7 @@ Playerbot code is currently available for both "MaNGOS":https://github.com/mango
 
 h3. Release Code (master branch)
 
-This is tried and tested code (full support provided)
+This is tried and tested code (full support provided):
 
 * Playerbot for MaNGOS
 
@@ -19,7 +19,7 @@ This is tried and tested code (full support provided)
 
 h3. Beta Test Code (master branch)
 
-This code is generally available for testing (full support provided) 
+This code is generally available for testing (full support provided): 
 
 * Playerbot for MaNGOS
 
