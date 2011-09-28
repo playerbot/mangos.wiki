@@ -1,9 +1,9 @@
-
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 
 <pre>/s .bot add BOTNAME (add character to world)
 /s .bot remove BOTNAME
-/s .bot co|combatorder BOTNAME COMBATORDER [TARGET]/invite BOTNAME (bot will auto accept invite)
+/s .bot co|combatorder BOTNAME COMBATORDER [TARGET]
+/invite BOTNAME (bot will auto accept invite)
 /t BOTNAME attack (bot will attack selected target, similar to the way a pet can attack)
 /t BOTNAME follow (orders bot to follow player; will also revive bot if dead or teleport bot if far away)
 /t BOTNAME stay
