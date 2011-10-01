@@ -1,7 +1,7 @@
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
-
-<pre>/s .bot add BOTNAME (add character to world)
-/s .bot remove BOTNAME
+<p>
+/s .bot add BOTNAME (add character to world)
+%{color:red;}/s .bot remove BOTNAME%
 /s .bot co|combatorder BOTNAME COMBATORDER [TARGET]
 /invite BOTNAME (bot will auto accept invite)
 /t BOTNAME attack (bot will attack selected target, similar to the way a pet can attack)
@@ -16,7 +16,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 /t BOTNAME report (bot reports all items needed to finish quests)
 /t BOTNAME stats (bot shows available money, free inventory space and estimated item repair costs)
 /t BOTNAME survey (bot shows all available gameobjects, within a local perimeter around the bot)
-/t BOTNAME find <GAMEOBJECT LINK> (bot will travel to the gameobject location and then wait)
+/t BOTNAME find <GAMEOBJECT LINK> (bot will travel** to the gameobject location and then wait)
 /t BOTNAME get <GAMEOBJECT LINK> (bot will fetch the selected gameobject and then return to the player)
 /t BOTNAME quests (List bot's current quests)
 /t BOTNAME drop <QUESTLINK> (Drop a quest)
@@ -36,8 +36,8 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 /t BOTNAME repair all (bot(s) will seek out armourer and repair all damaged items equipped, or in bags )
 /t BOTNAME bank  (Lists bot(s) bank balance)
 /t BOTNAME bank deposit [Item Link][Item Link] .. (Deposit item(s) in bank)
-/t BOTNAME bank withdraw [Item Link][Item Link] ..  (Withdraw item(s) from bank. ([Item Link] from bank))</pre>
-
+/t BOTNAME bank withdraw [Item Link][Item Link] ..  (Withdraw item(s) from bank. ([Item Link] from bank))
+</p>
 h3. Additional Bot Commands: Playerbot for MaNGOS
 
 <pre>/t BOTNAME talent (Lists bot(s) active talents [TALENT LINK] & glyphs [GLYPH LINK], unspent talent points & cost to reset all talents)
