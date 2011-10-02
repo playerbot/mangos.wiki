@@ -15,7 +15,7 @@ h2. Key:
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 
 
-*/s* commands:
+*SAY* commands:
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*.bot add* <font color=red>*_BOTNAME_*</font>|add character to world|
@@ -27,7 +27,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*/invite* <font color=red>*_BOTNAME_*</font>|bot will auto accept party invite|
 |*/uninvite* <font color=red>*_BOTNAME_*</font>|bot will auto accept party uninvite|
 
-*/t* & */p* commands:
+*TELL* commands:
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*attack*|bot will attack selected target, similar to the way a pet can attack|
