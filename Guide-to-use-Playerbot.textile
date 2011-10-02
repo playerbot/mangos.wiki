@@ -2,15 +2,16 @@ h2. Key:
 
 |_.<font color=grey>IDENTIFIER</font>|_.<font color=grey>DESCRIPTION</font>|
 | <font color=red>*_BOTNAME_*</font>|name of bot character|
-| <font color=blue>*_TARGET_*</font>|name of bot or player character|
+| <font color=blue>*_FRIEND_*</font>|name bot or player character|
+| <font color=brown>*_TARGET_*</font>|select gameobject or (NPC) non-player character|
 | &#124; |logical OR|
 | *&*|logical AND|
 | */command*|MACRO commands|
 | */s*|chat: SAY|
 | */p*|chat: PARTY|
-| */t* <font color=red>*_BOTNAME_*</font>|chat: TELL|
-| */w* <font color=red>*_BOTNAME_*</font>|chat: TELL|
-| *<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession>|  
+| */t* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
+| */w* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
+| *<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject>|  
 
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 
@@ -19,7 +20,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*.bot add* <font color=red>*_BOTNAME_*</font>|add character to world|
 |*.bot remove* <font color=red>*_BOTNAME_*</font>|remove character from world|
-|*.bot < co &#124; combatorder >* <font color=red>*_BOTNAME_*</font> <TANK &#124; HEAL &#124; ASSIST <font color=blue>*_TARGET_*</font> &#124; PROTECT <font color=blue>*_TARGET_*</font>>|assign bot role|
+|*.bot < co &#124; combatorder >* <font color=red>*_BOTNAME_*</font> <TANK &#124; HEAL &#124; ASSIST <font color=blue>*_FRIEND_*</font> &#124; PROTECT <font color=blue>*_FIREND_*</font>>|assign bot role|
 
 *MACRO* commands:
 
@@ -27,7 +28,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*/invite* <font color=red>*_BOTNAME_*</font>|bot will auto accept party invite|
 |*/uninvite* <font color=red>*_BOTNAME_*</font>|bot will auto accept party uninvite|
 
-*TELL* commands:
+*TELL/PARTY* commands:
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*attack*|bot will attack selected target, similar to the way a pet can attack|
@@ -36,8 +37,9 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*assist*|you'll need to be attacking something and the bot only does melee atm|
 |*spells*|replies with all spells known to bot|
 |*cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font> >*|
-|*use <font color=green>[</font> Item LINK <font color=green>]</font>..*|
-|*equip <font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*use <font color=green>[</font> Item LINK <font color=green>]</font>..*|use item (e.g food, drink, etc)|
+|*use <font color=green>[</font> Item LINK <font color=green>]</font>* <font color=brown>*_TARGET_*</font>|use item on <font color=brown>*_TARGET_*</font> (e.g quest item)|
+|*equip <font color=green>[</font> Item LINK <font color=green>]</font>..*|equip bot with weapons, armour or trinkets|
 |*reset*|will reset states, orders and loot list|
 |*report*|bot reports all items needed to finish quests|
 |*stats*|bot shows available money, free inventory space and estimated item repair costs|
