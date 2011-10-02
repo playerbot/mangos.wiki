@@ -1,17 +1,18 @@
 h2. Key: 
 
 |_.<font color=grey>IDENTIFIER</font>|_.<font color=grey>DESCRIPTION</font>|
-| <font color=red>*_BOTNAME_*</font>|name of bot character|
-| <font color=blue>*_FRIEND_*</font>|name bot or player character|
-| <font color=brown>*_TARGET_*</font>|select gameobject or (NPC) non-player character|
-| &#124; |logical OR|
-| *&*|logical AND|
-| */command*|MACRO commands|
-| */s*|chat: SAY|
-| */p*|chat: PARTY|
-| */t* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
-| */w* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
-| *<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject>|  
+|<font color=red>*_BOTNAME_*</font>|name of bot character|
+|<font color=blue>*_FRIEND_*</font>|name bot or player character|
+|<font color=brown>*_TARGET_*</font>|select gameobject or (NPC) non-player character|
+|&#124; |logical OR|
+|*&*|logical AND|
+|*/command*|MACRO commands|
+|*/s*|chat: SAY|
+|*/p*|chat: PARTY|
+|*/t* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
+|*/w* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
+|*<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject>|
+|*(<font color=purple>shortcut</font>)*|assign shortcut to command or sub-command|
 
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 
@@ -39,7 +40,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font> >*|
 |*use <font color=green>[</font> Item LINK <font color=green>]</font>..*|use item (e.g food, drink, etc)|
 |*use <font color=green>[</font> Item LINK <font color=green>]</font>* <font color=brown>*_TARGET_*</font>|use item on <font color=brown>*_TARGET_*</font> (e.g quest item)|
-|*equip <font color=green>[</font> Item LINK <font color=green>]</font>..*|equip bot with weapons, armour or trinkets|
+|*equip <font color=green>[</font> Item LINK <font color=green>]</font>..*|equip bot with containers, weapons, armour or trinkets|
 |*reset*|will reset states, orders and loot list|
 |*report*|bot reports all items needed to finish quests|
 |*stats*|bot shows available money, free inventory space and estimated item repair costs|
@@ -53,9 +54,9 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*pet cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>>*|
 |*pet toggle <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>>* toggles autocast for a given spell|
 |*pet state*|Shows current react mode of bot's pet|
-|*pet react <font color=orange>STATE</font>*|*<font color=orange>STATE</font> = <(a)ggressive &#124; (d)efensive &#124; (p)assive>*|
+|*pet react <font color=orange>MODE</font>*|*<font color=orange>MODE</font> = <(<font color=purple>a</font>)ggressive &#124; (<font color=purple>d</font>)efensive &#124; (<font color=purple>p</font>)assive>*|
 |*collect*|shows collect subcommand options and current collect status|
-|*collect <subcommand(s)>*|subcommands can be alone or together [none combat loot objects profession quest]|
+|*collect <font color=orange>OBJECT</font>*|<font color=orange>OBJECT</font> = [none (& &#124;) combat (& &#124;) loot (& &#124;) objects (& &#124;) profession (& &#124;) quest]|
 |*sell <font color=green>[</font> Item LINK <font color=green>]</font>..*|bot will add item to it's m_itemIds, for later sale|
 |*auction*|bot will display all it's active owned auctions. Auction info will include an <AUCTION LINK>|
 |*auction add <ITEM LINK>*|bot will add item to it's m_itemIds, for later auction|
