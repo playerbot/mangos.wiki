@@ -1,16 +1,16 @@
-
 h2. Key: 
-<p>
-* *_BOTNAME_*  - (name of bot character)
-* *_TARGET_*   - (name of bot or player character)
-* *|*          - (logical OR)
-* *&*          - (logical AND)
-* */*          - (Ingame command)
-* */s*         -  (Chat: SAY)
-* */p*         -  (Chat: PARTY)
-* */t* *_BOTNAME_* - (Chat: TELL)
-* */w* *_BOTNAME_* - (Chat: TELL)</p>
-* *[* _NAME_ *LINK]* - (_NAME_ <Spell | Item | Quest | Training | Profession>)   
+
+|_.identifier|_.description|
+| <font color=red>*_BOTNAME_*</font>|name of bot character|
+| <font color=blue>*_TARGET_*</font>|name of bot or player character|
+| &#124; |logical OR|
+| *&*|logical AND|
+| */*|Ingame command|
+| */s*|chat: SAY|
+| */p*|chat: PARTY|
+| */t* <font color=red>*_BOTNAME_*</font>|chat: TELL|
+| */w* <font color=red>*_BOTNAME_*</font>|chat: TELL|
+| *<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession>|  
 
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 
