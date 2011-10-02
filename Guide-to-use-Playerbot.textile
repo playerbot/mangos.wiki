@@ -60,7 +60,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*pet state*|Shows current react *<font color=orange>MODE</font>* of bot's pet|
 |*pet react <font color=orange>MODE</font>*|*<font color=orange>MODE</font> = <(<font color=purple>a</font>)ggressive &#124; (<font color=purple>d</font>)efensive &#124; (<font color=purple>p</font>)assive>*|
 |*collect*|Shows collect *<font color=orange>OBJECT</font>* options and current collect status|
-|*collect  <font color=orange>OBJECT</font>*|Sets status, *<font color=orange>OBJECT</font> = [ none combat loot objects profession quest ]*|
+|*collect  <font color=orange>OBJECT</font>*|Sets collect status, *<font color=orange>OBJECT</font> = [ none combat loot objects profession quest ]*|
 |*sell <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out vendor closeby and sell *<font color=green>[</font> Item LINK <font color=green>]</font>..*|
 |*auction*|Order bot(s) to seek out auctioneer closeby and display bot's active *<font color=green>[</font> Auction LINK <font color=green>]</font>..*|
 |*auction add <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out auctioneer closeby and add *<font color=green>[</font> Item LINK <font color=green>]</font>..*|
