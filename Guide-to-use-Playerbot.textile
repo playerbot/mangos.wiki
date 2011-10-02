@@ -35,7 +35,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*stay*|orders bot not to follow player and stand still|
 |*assist*|you'll need to be attacking something and the bot only does melee atm|
 |*spells*|replies with all spells known to bot|
-|*cast < SPELLID &#124; SPELLNAME &#124; SPELLLINK >*|
+|*cast <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font> >*|
 |*use <font color=green>[</font> Item LINK <font color=green>]</font>*|
 |*equip <font color=green>[</font> Item LINK <font color=green>]</font>*|
 |*reset*|will reset states, orders and loot list|
@@ -48,21 +48,23 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*drop <QUESTLINK>*|Drop a quest|
 |*orders*|Shows bot's combat orders|
 |*pet spells*|Shows spells known to bot's pet. Autocast spells will be shown in green|
-|*pet cast <SPELLID &#124; SPELLNAME &#124; SPELLLINK>*|
-|*pet toggle <SPELLID &#124; SPELLNAME &#124; SPELLLINK>*|Toggle autocast for a given spell|
+|*pet cast <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>*|
+|*pet toggle <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>*|Toggle autocast for a given spell|
 |*pet state*|Shows current react mode of bot's pet|
-|*pet react <(a)ggressive &#124; (d)efensive &#124; (p)assive>*|Set bot's pet reaction mode|
+|*pet react state*| state = <(a)ggressive &#124; (d)efensive &#124; (p)assive>|
 |*collect*|shows collect subcommand options and current collect status|
 |*collect <subcommand(s)>*|subcommands can be alone or together [none combat loot objects profession quest]|
-|*sell <ITEM LINK>*|bot will add item to it's m_itemIds, for later sale|
+|*sell <font color=green>[</font> Item LINK <font color=green>]</font><font color=green>[</font> Item LINK <font color=green>]</font><font color=green>[</font> Item LINK <font color=green>]</font>..*|bot will add item to it's m_itemIds, for later sale|
 |*auction*|bot will display all it's active owned auctions. Auction info will include an <AUCTION LINK>|
 |*auction add <ITEM LINK>*|bot will add item to it's m_itemIds, for later auction|
 |*auction remove <AUCTION LINK>*|bot will add auctionid to it's m_auctions, for later auction cancellation|
 |*repair <ITEM LINK>*|bot will seek out armourer and repair selected items specified by <ITEM LINK>|
 |*repair all*|bot(s) will seek out armourer and repair all damaged items equipped, or in bags|
-|*bank*|Lists bot(s) bank balance)
+|*bank*|Lists bot(s) bank balance|
 |*bank deposit [Item Link][Item Link]..*|Deposit item(s) in bank|
 |*bank withdraw [Item Link][Item Link]..*|Withdraw item(s) from bank.[Item Link] from bank|
+
+</p>
 
 h3. Additional Bot Commands: Playerbot for MaNGOS
 
