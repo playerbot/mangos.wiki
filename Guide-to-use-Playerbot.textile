@@ -6,12 +6,13 @@ h2. Key:
 |<font color=brown>*_TARGET_*</font>|select gameobject or (NPC) non-player character|
 |&#124; |logical OR|
 |*&*|logical AND|
+|*..*|multiple instances|
 |*/command*|MACRO commands|
 |*/s*|chat: SAY|
 |*/p*|chat: PARTY|
 |*/t* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
 |*/w* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
-|*<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject>|
+|*<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject &#124; Auction>|
 |*(<font color=purple>shortcut</font>)*|assign *<font color=purple>shortcut</font>* to command or sub-command|
 
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
@@ -44,27 +45,31 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*reset*|Reset states, orders and loot list|
 |*report*|Reports the status of all collect objectives, to enable bot(s) to finish quests|
 |*stats*|Shows bot(s) available money, free inventory space and estimated item repair costs|
-|*survey*|Shows all available *<font color=green>[</font> Gameobject LINK <font color=green>]</font>*s, within a local perimeter around the bot|
+|*survey*|Shows all available *<font color=green>[</font> Gameobject LINK <font color=green>]</font>..*, within a local perimeter around the bot|
 |*find <font color=green>[</font> Gameobject LINK <font color=green>]</font>*|Order bot(s) to locate *<font color=green>[</font> Gameobject LINK <font color=green>]</font>* and then wait. Useful in quest objectives|
-|*get <font color=green>[</font> Gameobject LINK <font color=green>]</font>..*|Fetch the selected *<font color=green>[</font> Gameobject LINK <font color=green>]</font>* and then return to the player|
+|*get <font color=green>[</font> Gameobject LINK <font color=green>]</font>..*|Fetch the selected *<font color=green>[</font> Gameobject LINK <font color=green>]</font>..* and then return to the player|
 |*quest*|List bot's current quests|
+|*quest (<font color=purple>a</font>)dd <font color=green>[</font> Quest LINK <font color=green>]</font>..*|Order bot(s) to seek out questgiver closeby and add *<font color=green>[</font> Quest LINK <font color=green>]</font>..*|
+|*quest (<font color=purple>d</font>)rop <font color=green>[</font> Quest LINK <font color=green>]</font>*|Order bot(s) to abandon *<font color=green>[</font> Quest LINK <font color=green>]</font>*|
+|*quest (<font color=purple>e</font>)nd*|Order bot(s) to seek out questgiver closeby and turn in all relevant completed quests|
+|*quest (<font color=purple>l</font>)ist*|Orders bot(s) to seek out questgiver and show new available *<font color=green>[</font> Quest LINK <font color=green>]</font>..*|
 |*orders*|Shows bot's combat orders|
 |*pet spells*|Shows spells known to bot's pet. Autocast spells will be shown in green|
 |*pet cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>>*|
 |*pet toggle <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>>* toggles autocast for a given spell|
-|*pet state*|Shows current react mode of bot's pet|
+|*pet state*|Shows current react *<font color=orange>MODE</font>* of bot's pet|
 |*pet react <font color=orange>MODE</font>*|*<font color=orange>MODE</font> = <(<font color=purple>a</font>)ggressive &#124; (<font color=purple>d</font>)efensive &#124; (<font color=purple>p</font>)assive>*|
-|*collect*|shows collect *<font color=orange>OBJECT</font>* options and current collect status|
-|*collect  <font color=orange>OBJECT</font>*|*<font color=orange>OBJECT</font> = [ none combat loot objects profession quest ]*|
-|*sell <font color=green>[</font> Item LINK <font color=green>]</font>..*|bot will add item to it's m_itemIds, for later sale|
-|*auction*|bot will display all it's active owned auctions. Auction info will include an <AUCTION LINK>|
-|*auction add <ITEM LINK>*|bot will add item to it's m_itemIds, for later auction|
-|*auction remove <AUCTION LINK>*|bot will add auctionid to it's m_auctions, for later auction cancellation|
-|*repair <ITEM LINK>*|bot will seek out armourer and repair selected items specified by <ITEM LINK>|
-|*repair all*|bot(s) will seek out armourer and repair all damaged items equipped, or in bags|
-|*bank*|Lists bot(s) bank balance|
-|*bank deposit <font color=green>[</font> Item LINK <font color=green>]</font>..*|Deposit item(s) in bank|
-|*bank withdraw <font color=green>[</font> Item LINK <font color=green>]</font>..*|Withdraw item(s) from bank.[Item Link] from bank|
+|*collect*|Shows collect *<font color=orange>OBJECT</font>* options and current collect status|
+|*collect  <font color=orange>OBJECT</font>*|Sets status, *<font color=orange>OBJECT</font> = [ none combat loot objects profession quest ]*|
+|*sell <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out vendor closeby and sell *<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*auction*|Order bot(s) to seek out auctioneer closeby and display bot's active *<font color=green>[</font> Auction LINK <font color=green>]</font>..*|
+|*auction add <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out auctioneer closeby and add *<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*auction remove <font color=green>[</font> Auction LINK <font color=green>]</font>..*|Order bot to seek out auctioneer closeby and remove *<font color=green>[</font> Auction LINK <font color=green>]</font>..*|
+|*repair <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out armourer closeby and repair selected *<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*repair all*|Order bot(s) to seek out armourer closeby and repair all damaged items equipped, or in bags|
+|*bank*|Order bot(s) to seek out banker closeby and list bot's bank balance|
+|*bank deposit <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out banker closeby and deposit *<font color=green>[</font> Item LINK <font color=green>]</font>..* in bank|
+|*bank withdraw <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out banker closeby and withdraw *<font color=green>[</font> Item LINK <font color=green>]</font>..* from bank|
 
 </p>
 
