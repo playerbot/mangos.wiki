@@ -12,7 +12,7 @@ h2. Key:
 |*/t* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
 |*/w* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
 |*<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject>|
-|*(<font color=purple>shortcut</font>)*|assign shortcut to command or sub-command|
+|*(<font color=purple>shortcut</font>)*|assign *<font color=purple>shortcut</font>* to command or sub-command|
 
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 
