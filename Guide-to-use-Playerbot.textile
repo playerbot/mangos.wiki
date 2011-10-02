@@ -36,7 +36,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*follow*|Orders bot to follow player; will also revive bot if dead or teleport bot if far away|
 |*stay*|Order bot(s) to stand and not follow the player|
 |*assist*|In combat you can order bot(s) to come to your aid|
-|*spells*|Shows with all spells known to bot|
+|*spells*|Shows all spells known to bot|
 |*cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font> >*|
 |*use <font color=green>[</font> Item LINK <font color=green>]</font>..*|use item (e.g food, drink, etc)|
 |*use <font color=green>[</font> Item LINK <font color=green>]</font>* <font color=brown>*_TARGET_*</font>|use item on <font color=brown>*_TARGET_*</font> (e.g quest item)|
