@@ -35,9 +35,9 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*stay*|orders bot not to follow player and stand still|
 |*assist*|you'll need to be attacking something and the bot only does melee atm|
 |*spells*|replies with all spells known to bot|
-|*cast <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font> >*|
+|*cast SPELL*|<SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font> >*|
 |*use <font color=green>[</font> Item LINK <font color=green>]</font>*|
-|*equip <font color=green>[</font> Item LINK <font color=green>]</font>*|
+|*equip <font color=green>[</font> Item LINK <font color=green>]</font><font color=green>[</font> Item LINK <font color=green>]</font><font color=green>[</font> Item LINK <font color=green>]</font>..*|
 |*reset*|will reset states, orders and loot list|
 |*report*|bot reports all items needed to finish quests|
 |*stats*|bot shows available money, free inventory space and estimated item repair costs|
@@ -48,8 +48,8 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*drop <QUESTLINK>*|Drop a quest|
 |*orders*|Shows bot's combat orders|
 |*pet spells*|Shows spells known to bot's pet. Autocast spells will be shown in green|
-|*pet cast <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>*|
-|*pet toggle <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>*|Toggle autocast for a given spell|
+|*pet cast SPELL*|*SPELL = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>>*|
+|*pet toggle SPELL*|*SPELL = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>>* toggles autocast for a given spell|
 |*pet state*|Shows current react mode of bot's pet|
 |*pet react state*| state = <(a)ggressive &#124; (d)efensive &#124; (p)assive>|
 |*collect*|shows collect subcommand options and current collect status|
