@@ -38,50 +38,51 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*stay*|Order bot(s) to stand and not follow the player|
 |*assist*|Order bot(s) to come to your aid, during combat|
 |*spells*|Shows all spells known to bot(s)|
-|*cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font> >*|
-|*use <font color=green>[</font> Item LINK <font color=green>]</font>..*|Use item (e.g food, drink, etc)|
-|*use <font color=green>[</font> Item LINK <font color=green>]</font>* <font color=brown>*_TARGET_*</font>|Use item on <font color=brown>*_TARGET_*</font> (e.g quest item)|
-|*equip <font color=green>[</font> Item LINK <font color=green>]</font>..*|Equip bot with containers, weapons, armour and trinkets from it's inventory|
+|*cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; ^<font color=red>1</font>^<font color=green>[</font> Spell LINK <font color=green>]</font> >*|
+|*use ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Use item (e.g food, drink, etc)|
+|*use ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>* <font color=brown>*_TARGET_*</font>|Use item on <font color=brown>*_TARGET_*</font> (e.g quest item)|
+|*equip ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Equip bot with containers, weapons, armour and trinkets from it's inventory|
 |*reset*|Reset states, orders and loot list|
 |*report*|Reports the status of all collect objectives, to enable bot(s) to finish quests|
 |*stats*|Shows bot(s) available money, free inventory space and estimated item repair costs|
-|*survey*|Shows all available *<font color=green>[</font> Gameobject LINK <font color=green>]</font>..*, within a local perimeter around the bot|
-|*find <font color=green>[</font> Gameobject LINK <font color=green>]</font>*|Order bot(s) to locate *<font color=green>[</font> Gameobject LINK <font color=green>]</font>* and then wait. Useful in quest objectives|
-|*get <font color=green>[</font> Gameobject LINK <font color=green>]</font>..*|Fetch the selected *<font color=green>[</font> Gameobject LINK <font color=green>]</font>..* and then return to the player|
+|*survey*|Shows all available *^<font color=red>1</font>^<font color=green>[</font> Gameobject LINK <font color=green>]</font>..*, within a local perimeter around the bot|
+|*find ^<font color=red>1</font>^<font color=green>[</font> Gameobject LINK <font color=green>]</font>*|Order bot(s) to locate *^<font color=red>1</font>^<font color=green>[</font> Gameobject LINK <font color=green>]</font>* and then wait. Useful in quest objectives|
+|*get ^<font color=red>1</font>^<font color=green>[</font> Gameobject LINK <font color=green>]</font>..*|Fetch the selected *^<font color=red>1</font>^<font color=green>[</font> Gameobject LINK <font color=green>]</font>..* and then return to the player|
 |*quest*|List bot's current quests|
-|*quest (<font color=purple>a</font>)dd <font color=green>[</font> Quest LINK <font color=green>]</font>..*|Order bot(s) to seek out questgiver closeby and add *<font color=green>[</font> Quest LINK <font color=green>]</font>..*|
-|*quest (<font color=purple>d</font>)rop <font color=green>[</font> Quest LINK <font color=green>]</font>*|Order bot(s) to abandon *<font color=green>[</font> Quest LINK <font color=green>]</font>*|
+|*quest (<font color=purple>a</font>)dd ^<font color=red>1</font>^<font color=green>[</font> Quest LINK <font color=green>]</font>..*|Order bot(s) to seek out questgiver closeby and add *^<font color=red>1</font>^<font color=green>[</font> Quest LINK <font color=green>]</font>..*|
+|*quest (<font color=purple>d</font>)rop ^<font color=red>1</font>^<font color=green>[</font> Quest LINK <font color=green>]</font>*|Order bot(s) to abandon *^<font color=red>1</font>^<font color=green>[</font> Quest LINK <font color=green>]</font>*|
 |*quest (<font color=purple>e</font>)nd*|Order bot(s) to seek out questgiver closeby and turn in all relevant completed quests|
-|*quest (<font color=purple>l</font>)ist*|Orders bot(s) to seek out questgiver and show new available *<font color=green>[</font> Quest LINK <font color=green>]</font>..*|
+|*quest (<font color=purple>l</font>)ist*|Orders bot(s) to seek out questgiver and show new available *^<font color=red>1</font>^<font color=green>[</font> Quest LINK <font color=green>]</font>..*|
 |*orders*|Shows bot's combat orders|
 |*pet spells*|Shows spells known to bot's pet. Autocast spells will be shown in green|
-|*pet cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>>*|
-|*pet toggle <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; <font color=green>[</font> Spell LINK <font color=green>]</font>>* toggles autocast for a given spell|
+|*pet cast <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; ^<font color=red>1</font>^<font color=green>[</font> Spell LINK <font color=green>]</font>>*|
+|*pet toggle <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; ^<font color=red>1</font>^<font color=green>[</font> Spell LINK <font color=green>]</font>>* toggles autocast for a given spell|
 |*pet state*|Shows current react *<font color=orange>MODE</font>* of bot's pet|
 |*pet react <font color=orange>MODE</font>*|*<font color=orange>MODE</font> = <(<font color=purple>a</font>)ggressive &#124; (<font color=purple>d</font>)efensive &#124; (<font color=purple>p</font>)assive>*|
 |*collect*|Shows collect *<font color=orange>OBJECT</font>* options and current collect status|
 |*collect  <font color=orange>OBJECT</font>*|Sets collect status, *<font color=orange>OBJECT</font> = [ none combat loot objects profession quest ]*|
-|*sell <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out vendor closeby and sell *<font color=green>[</font> Item LINK <font color=green>]</font>..*|
-|*auction*|Order bot(s) to seek out auctioneer closeby and display bot's active *<font color=green>[</font> Auction LINK <font color=green>]</font>..*|
-|*auction add <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out auctioneer closeby and add *<font color=green>[</font> Item LINK <font color=green>]</font>..*|
-|*auction remove <font color=green>[</font> Auction LINK <font color=green>]</font>..*|Order bot to seek out auctioneer closeby and remove *<font color=green>[</font> Auction LINK <font color=green>]</font>..*|
-|*repair <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out armourer closeby and repair selected *<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*sell ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out vendor closeby and sell *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*auction*|Order bot(s) to seek out auctioneer closeby and display bot's active *^<font color=red>1</font>^<font color=green>[</font> Auction LINK <font color=green>]</font>..*|
+|*auction add ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out auctioneer closeby and add *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*auction remove ^<font color=red>1</font>^<font color=green>[</font> Auction LINK <font color=green>]</font>..*|Order bot to seek out auctioneer closeby and remove *^<font color=red>1</font>^<font color=green>[</font> Auction LINK <font color=green>]</font>..*|
+|*repair ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out armourer closeby and repair selected *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
 |*repair all*|Order bot(s) to seek out armourer closeby and repair all damaged items equipped, or in bags|
 |*bank*|Order bot(s) to seek out banker closeby and list bot's bank balance|
-|*bank deposit <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out banker closeby and deposit *<font color=green>[</font> Item LINK <font color=green>]</font>..* in bank|
-|*bank withdraw <font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out banker closeby and withdraw *<font color=green>[</font> Item LINK <font color=green>]</font>..* from bank|
-|*skill*|lists bot(s) *<font color=green>[</font> Profession LINK <font color=green>]</font>..* primary professions|
-|*skill train*|Order bot(s) to seek out trainer closeby and list available *<font color=green>[</font> Training LINK <font color=green>]</font>..*|
-|*skill learn <font color=green>[</font> Training LINK <font color=green>]</font>..*|Order bot to seek out trainer closeby and learn *<font color=green>[</font> Training LINK <font color=green>]</font>..*|
-|*skill unlearn <font color=green>[</font> Profession LINK <font color=green>]</font>*|Order bot to seek out trainer closeby & unlearn *<font color=green>[</font> Profession LINK <font color=green>]</font>* & associated spells|
+|*bank deposit ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out banker closeby and deposit *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..* in bank|
+|*bank withdraw ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out banker closeby and withdraw *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..* from bank|
+|*skill*|lists bot(s) *^<font color=red>1</font>^<font color=green>[</font> Profession LINK <font color=green>]</font>..* primary professions|
+|*skill train*|Order bot(s) to seek out trainer closeby and list available *^<font color=red>1</font>^<font color=green>[</font> Training LINK <font color=green>]</font>..*|
+|*skill learn ^<font color=red>1</font>^<font color=green>[</font> Training LINK <font color=green>]</font>..*|Order bot to seek out trainer closeby and learn *^<font color=red>1</font>^<font color=green>[</font> Training LINK <font color=green>]</font>..*|
+|*skill unlearn ^<font color=red>1</font>^<font color=green>[</font> Profession LINK <font color=green>]</font>*|Order bot to seek out trainer closeby & unlearn *^<font color=red>1</font>^<font color=green>[</font> Profession LINK <font color=green>]</font>* & associated spells|
 
 </p>
 
 h3. Additional Bot Commands: Playerbot for MaNGOS
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
-|*talent*|Lists bot(s) *<font color=green>[</font> Talent LINK <font color=green>]</font>..* & *<font color=green>[</font> Glyph LINK <font color=green>]</font>..*, unspent talent points & cost to reset all talents|
-|*talent learn <font color=green>[</font> Talent LINK <font color=green>]</font>..*|Learn selected talent for bot *[Inspect->Talent]* tab or <*font color=green>[</font> Talent LINK <font color=green>]</font>..*|
-|*talent reset*|Order bot to seek out class trainer closeby and reset all talents *^<font color=red>1</font>^*|
+|*talent*|Lists bot(s) *^<font color=red>1</font>^<font color=green>[</font> Talent LINK <font color=green>]</font>..* & *^<font color=red>1</font>^<font color=green>[</font> Glyph LINK <font color=green>]</font>..*, unspent talent points & cost to reset all talents|
+|*talent learn ^<font color=red>1</font>^<font color=green>[</font> Talent LINK <font color=green>]</font>..*|Learn selected talent for bot *[Inspect->Talent]* tab or *^<font color=red>1</font>^<font color=green>[</font> Talent LINK <font color=green>]</font>..*|
+|*talent reset*|Order bot to seek out class trainer closeby and reset all talents *^<font color=red>2</font>^*|
 
-*^<font color=red>1</font>^* Tax increases per bot, each time talents are reset.
+*^<font color=red>1</font>^* To select *<font color=green>[</font>* _name_ *LINK <font color=green>]</font>, &#60;Hold Shift Key&#62;&#60;Left Mouse Click On Link&#62;*.
+*^<font color=red>2</font>^* Tax increases per bot, each time talents are reset.
