@@ -22,7 +22,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*.bot add* <font color=red>*_BOTNAME_*</font>|add character to world|
 |*.bot remove* <font color=red>*_BOTNAME_*</font>|remove character from world|
-|*.bot < co &#124; combatorder >* <font color=red>*_BOTNAME_*</font> <TANK &#124; HEAL &#124; ASSIST <font color=blue>*_FRIEND_*</font> &#124; PROTECT <font color=blue>*_FIREND_*</font>>|assign bot role|
+|*.bot < co &#124; combatorder >* <font color=red>*_BOTNAME_*</font> <TANK &#124; HEAL &#124; ASSIST <font color=blue>*_FRIEND_*</font> &#124; PROTECT <font color=blue>*_FRIEND_*</font>>|assign bot role|
 
 *MACRO* commands:
 
