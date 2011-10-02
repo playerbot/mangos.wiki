@@ -5,7 +5,7 @@ h2. Key:
 | <font color=blue>*_TARGET_*</font>|name of bot or player character|
 | &#124; |logical OR|
 | *&*|logical AND|
-| */*|Ingame command|
+| */command*|MACRO commands|
 | */s*|chat: SAY|
 | */p*|chat: PARTY|
 | */t* <font color=red>*_BOTNAME_*</font>|chat: TELL|
@@ -14,7 +14,6 @@ h2. Key:
 
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 
-
 *SAY* commands:
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
@@ -22,6 +21,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*.bot remove* <font color=red>*_BOTNAME_*</font>|remove character from world|
 |*.bot < co &#124; combatorder >* <font color=red>*_BOTNAME_*</font> <TANK &#124; HEAL &#124; ASSIST <font color=blue>*_TARGET_*</font> &#124; PROTECT <font color=blue>*_TARGET_*</font>>|assign bot role|
 
+*MACRO* commands:
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*/invite* <font color=red>*_BOTNAME_*</font>|bot will auto accept party invite|
@@ -54,7 +54,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*pet react <font color=orange>STATE</font>*|*<font color=orange>STATE</font> = <(a)ggressive &#124; (d)efensive &#124; (p)assive>*|
 |*collect*|shows collect subcommand options and current collect status|
 |*collect <subcommand(s)>*|subcommands can be alone or together [none combat loot objects profession quest]|
-|*sell <font color=green>[</font> Item LINK <font color=green>]</font><font color=green>[</font> Item LINK <font color=green>]</font><font color=green>[</font> Item LINK <font color=green>]</font>..*|bot will add item to it's m_itemIds, for later sale|
+|*sell <font color=green>[</font> Item LINK <font color=green>]</font>..*|bot will add item to it's m_itemIds, for later sale|
 |*auction*|bot will display all it's active owned auctions. Auction info will include an <AUCTION LINK>|
 |*auction add <ITEM LINK>*|bot will add item to it's m_itemIds, for later auction|
 |*auction remove <AUCTION LINK>*|bot will add auctionid to it's m_auctions, for later auction cancellation|
