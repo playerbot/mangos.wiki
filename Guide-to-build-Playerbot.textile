@@ -40,7 +40,7 @@ In addition to the Beta Test Code (master branch), there are several branches th
 
 * Playerbot for MaNGOS Zero
 
-* Currently unavailable (Please use Beta Test Code)
+* "Playerbot branches":https://github.com/blueboy/portalzero/branches
 
 ***
 
@@ -127,3 +127,4 @@ The *--check* option does a dumby run, to check for conflicts. If none, remove a
 If you follow the instructions above, it is unlikely that you will experience any merge conflicts.
 However if you do, please contact support "Playerbot Thread":http://getmangos.com/community/topic/16235/playerbot/
  
+Once you have applied the Playerbot code successfully to the core, proceed with the build normally, according to your system.
