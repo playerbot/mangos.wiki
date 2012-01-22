@@ -1,7 +1,7 @@
 h2. Obtaining Playerbot Source Code
 
 
-Playerbot code is currently available for both "MaNGOS":https://github.com/mangos/mangos/tree/master and "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master cores.
+Playerbot code is currently available for "MaNGOS":https://github.com/mangos/mangos/tree/master , "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master cores and "MaNGOS One":https://github.com/mangos-one/server/tree/master.
 
 
 h3. Release Code (master branch)
@@ -16,6 +16,9 @@ This is tried and tested code (full support provided):
 
 * Currently unavailable (Please use Beta Test Code)
 
+* Playerbot for MaNGOS One
+
+* Currently unavailable (Please use Beta Test Code)
 
 h3. Beta Test Code (master branch)
 
@@ -29,6 +32,10 @@ This code is generally available for testing (full support provided):
 
 * "git://github.com/blueboy/portalzero.git":https://github.com/blueboy/portalzero
 
+* Playerbot for MaNGOS One
+
+* "git://github.com/blueboy/portalone.git":https://github.com/blueboy/portalone
+
 
 h3. Alpha Development Code
 
@@ -41,6 +48,10 @@ In addition to the Beta Test Code (master branch), there are several branches th
 * Playerbot for MaNGOS Zero
 
 * "Playerbot branches":https://github.com/blueboy/portalzero/branches
+
+* Playerbot for MaNGOS One
+
+* "Playerbot branches":https://github.com/blueboy/portalone/branches
 
 ***
 
@@ -56,7 +67,7 @@ This can be done directly or by applying a prepared patch.
 h3. Direct Merge Method
 
 
-1. Obtain either core. 
+1. Obtain appropriate core. 
 
 *MaNGOS*
 
@@ -70,6 +81,11 @@ bc. git clone git://github.com/mangos-zero/server.git <local repository>
 
 The default *local repository* will be called *server*, but you can change this to suite
 
+*MaNGOS One*
+
+bc. git clone git://github.com/mangos-one/server.git <local repository>
+
+The default *local repository* will be called *server*, but you can change this to suite
 
 2. Merging relevant Playerbot Code from the links given above. It is assumed that the core code
  is either clean or contains only playerbot code, previously merged (i.e. no other third party code).
@@ -78,7 +94,6 @@ bc. cd <local repository>
 git pull git://github.com/playerbot/mangos.git <branch name>
 
 The *branch name* will be an online branch, either *master* or a code sub-branch
-
 
 3. If you wish to update an existing *local repository*, then repeat instruction 2. All changes since
 the last merge will then be merged into the *local repository*
@@ -116,6 +131,18 @@ git fetch git://github.com/blueboy/portalzero.git master:portalzero
 git checkout portalzero
 HASH=`git log --pretty=oneline | grep -m 1 '\[z1[0-9]\{3\}]' | cut -d " " -f 1`
 git diff $HASH > playerbot_zero.patch</pre>
+
+Playerbot for MaNGOS One (full patch)
+
+Run the following script
+
+<pre>#!/bin/bash -x
+git clone git://github.com/mangos-one/server.git portal_one_patch
+cd portal_one_patch
+git fetch git://github.com/blueboy/portalone.git master:portalone
+git checkout portalone
+HASH=`git log --pretty=oneline | grep -m 1 '\[s1[0-9]\{3\}]' | cut -d " " -f 1`
+git diff $HASH > playerbot_one.patch</pre>
 
 copy the patch created to the *local repository*
 
