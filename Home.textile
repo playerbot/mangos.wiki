@@ -1,6 +1,6 @@
 h1. What is Playerbot
 
-The "Playerbot Project":http://getmangos.com/community/topic/16235/playerbot/ is a core modification, that supports the MaNGOS project.
+The "Playerbot Project":http://playerbot.osh.nu/ is a core modification, that supports the "MaNGOS project":http://getmangos.com/community/topic/16235/playerbot/.
 
 It lets you add additional characters from your account (normally upto 9), as bots that you control.
 The bots assist in all aspects of normal game play, combat, trading, questing and much much more....
