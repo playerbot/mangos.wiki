@@ -13,13 +13,13 @@ click the link for that branch.
 
 h4. Current Branches of PlayerBot
 
-* "New-AI PlayerBot Branch":https://github.com/blueboy/portal/commits/new-ai
+* "New-AI PlayerBot Branch":https://github.com/playerbot/mangos/wiki/PlayerBot-New-Ai-Branch
 
-* "AutoBot PlayerBot Branch":https://github.com/blueboy/portal/commits/autobot
+* "AutoBot PlayerBot Branch":https://github.com/playerbot/mangos/wiki/PlayerBot-AutoBot-Branch
 
-* "SharedBots PlayerBot Branch":https://github.com/blueboy/portal/commits/sharedbots
+* "SharedBots PlayerBot Branch":https://github.com/playerbot/mangos/wiki/PlayerBot-SharedBot-Branch
 
-* "SkillBot PlayerBot Branch":https://github.com/blueboy/portal/commits/skillbot
+* "SkillBot PlayerBot Branch":https://github.com/playerbot/mangos/wiki/PlayerBot-SkillBot-Branch
 
 * "Master and all Branch List":https://github.com/blueboy/portal/branches
 
