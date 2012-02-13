@@ -1,0 +1,28 @@
+h1. Whats currently being developed in PlayerBot ?
+
+PlayerBot development takes place through the work of a number of code contributors.
+Each contributor "pushes" his/her work to a "branch" of PlayerBot as an alpha/beta version
+to be tested. 
+A contributor may have his/her own branch they work with, or they may decide
+to work with others using a single branch between them.
+You can help by testing these branches so they can be finished and merged with the main
+release quicker!
+
+The following branches are currently being worked on.  For information about what they're doing,
+click the link for that branch.
+
+h4. Current Branches of PlayerBot
+
+* "New-AI PlayerBot Branch":https://github.com/blueboy/portal/commits/new-ai
+
+* "AutoBot PlayerBot Branch":https://github.com/blueboy/portal/commits/autobot
+
+* "SharedBots PlayerBot Branch":https://github.com/blueboy/portal/commits/sharedbots
+
+* "SkillBot PlayerBot Branch":https://github.com/blueboy/portal/commits/skillbot
+
+* "Master and all Branch List":https://github.com/blueboy/portal/branches
+
+
+
+
