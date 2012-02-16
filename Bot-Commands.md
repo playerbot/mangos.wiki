@@ -11,6 +11,14 @@ The first, gives the command to ONE bot.  The last gives the order to all bots i
 
 Some commands are 'switches' that you set and then leave it until you want to change it.
 
+Of course the most important commands are ...
+
+/t BOTNAME help (lists all the commands above and how they work. Except for the ".bot command" ones.)
+
+/t BOTNAME gm check talent spec (Does a validity check on all talentspecs in the database, only works for GMs or higher)
+
+Haha, now go check out all these commands you can use!
+
 ### [Summon Bots](https://github.com/playerbot/mangos/wiki/Summon-Bots)
 
 ### [Switches](https://github.com/playerbot/mangos/wiki/Bot-Switches)
