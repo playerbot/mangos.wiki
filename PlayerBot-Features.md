@@ -9,6 +9,6 @@ Check out all the things your Characters can do from the categories below!
 
 ### [Interaction](https://github.com/playerbot/mangos/wiki/Bot-Interaction)
 
-TradeSkills
+### [TradeSkills](https://github.com/playerbot/mangos/wiki/Bot-TradeSkills)
 
 Bot Commands
