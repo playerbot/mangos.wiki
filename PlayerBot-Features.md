@@ -11,4 +11,4 @@ Check out all the things your Characters can do from the categories below!
 
 ### [TradeSkills](https://github.com/playerbot/mangos/wiki/Bot-TradeSkills)
 
-Bot Commands
+### [Bot Commands](https://github.com/playerbot/mangos/wiki/Bot-Commands)
