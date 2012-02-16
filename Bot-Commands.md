@@ -15,7 +15,7 @@ Some commands are 'switches' that you set and then leave it until you want to ch
 
 ### [Switches](https://github.com/playerbot/mangos/wiki/Bot-Switches)
 
-### Combat
+### [Combat](https://github.com/playerbot/mangos/wiki/Combat-Commands)
 
 ### TradeSkills
 
