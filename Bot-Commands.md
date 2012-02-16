@@ -13,7 +13,7 @@ Some commands are 'switches' that you set and then leave it until you want to ch
 
 ### [Summon Bots](https://github.com/playerbot/mangos/wiki/Summon-Bots)
 
-### Switches
+### [Switches](https://github.com/playerbot/mangos/wiki/Bot-Switches)
 
 ### Combat
 
