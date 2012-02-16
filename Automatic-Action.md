@@ -3,7 +3,7 @@
 Your bots will perform certain tasks automatically. Other tasks you can tell them to automatically perform through commands.
 
 
-**Loot ** - Bots will automatically loot corpses
+**Loot** - Bots will automatically loot corpses
 
 **AutoEquip** - Bots will automatically equip items they can use IF you set them to 'autoequip' (see commands or .help in game)
 **Quests** - Bots will automatically attempt to take quests that YOU yourself take.
