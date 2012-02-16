@@ -7,7 +7,7 @@ Check out all the things your Characters can do from the categories below!
 
 ### [Automatic Action](https://github.com/playerbot/mangos/wiki/Automatic-Action)
 
-Interaction
+### [Interaction](https://github.com/playerbot/mangos/wiki/Bot-Interaction)
 
 TradeSkills
 
