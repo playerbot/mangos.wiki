@@ -1,0 +1,26 @@
+# Bot Commands
+
+There are many commands for bots..  Some of which are optional, and rarely needed.
+
+Others, are sometimes carried out automatically.
+
+Commands can be given 2 ways: /t BOTNAME <command> <options> etc. OR /p <command> <options> etc...
+
+The first, gives the command to ONE bot.  The last gives the order to all bots in the party!
+(so be careful how you give commands or they'll ALL drop that item you only intended one bot to drop!)
+
+Some commands are 'switches' that you set and then leave it until you want to change it.
+
+### Summon your Bots
+
+### Switches
+
+### Combat
+
+### TradeSkills
+
+### InterAction
+
+### Equipment
+
+### Pet Taming
