@@ -19,7 +19,7 @@ Some commands are 'switches' that you set and then leave it until you want to ch
 
 ### [Skill Commands](https://github.com/playerbot/mangos/wiki/Skill-Commands)
 
-### InterAction
+### [InterAction Commands](https://github.com/playerbot/mangos/wiki/InterAction-Commands)
 
 ### Equipment
 
