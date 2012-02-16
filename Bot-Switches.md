@@ -19,3 +19,7 @@ Switches work just like it sounds.. they turn settings for bots On, OFF, Or mayb
 
 /t BOTNAME talent reset (Resets all talents)
 
+/t BOTNAME autoequip ( bot will autoequip items they can use. Must be given each time you log in. once for ON, again for OFF)
+
+/t BOTNAME autoequip <on | of | now> ( either on, or off or do it now one time regardless of setting)
+
