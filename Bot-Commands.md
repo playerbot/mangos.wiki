@@ -21,6 +21,6 @@ Some commands are 'switches' that you set and then leave it until you want to ch
 
 ### [InterAction Commands](https://github.com/playerbot/mangos/wiki/InterAction-Commands)
 
-### Equipment
+### [Equipment Commands](https://github.com/playerbot/mangos/wiki/Equipment-Commands)
 
 ### Pet Taming
