@@ -11,7 +11,7 @@ The first, gives the command to ONE bot.  The last gives the order to all bots i
 
 Some commands are 'switches' that you set and then leave it until you want to change it.
 
-### Summon your Bots
+### [Summon Bots](https://github.com/playerbot/mangos/wiki/Summon-Bots)
 
 ### Switches
 
