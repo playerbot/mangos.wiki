@@ -7,6 +7,12 @@ Switches work just like it sounds.. they turn settings for bots On, OFF, Or mayb
 
 /t BOTNAME follow (orders bot to follow player; will also revive bot if dead or teleport bot if far away)
 
+/t BOTNAME follow far (orders bot to increment follow distance +1.0 from what it is now)
+
+/t BOTNAME follow near (orders bot to decrement follow distance -1.0 from what it is now)
+
+/t BOTNAME follow auto (turns auto variable follow distance on/off) see [Automatic Action](https://github.com/playerbot/mangos/wiki/Automatic-Action) for details.
+
 /t BOTNAME stay
 
 /t BOTNAME assist (you'll need to be attacking something and the bot only does melee atm)
