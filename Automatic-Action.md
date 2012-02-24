@@ -19,3 +19,5 @@ Your bots will perform certain tasks automatically. Other tasks you can tell the
 **Roll on Items** - Bots will automatically roll on items for need/greed/ and will also pass.
 
 **Attack** - Bots will automatically attack non-friendly creatures or npcs if they are close enough.
+
+**AutoVariableFollow distance** - Bots will automatically follow at varying distances/positions based on combat orders. This defaults to ON but can be turned off by giving the command /t BOTNAME or /p 'follow auto'.
