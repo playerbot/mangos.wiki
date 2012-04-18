@@ -7,7 +7,7 @@ The bots assist in all aspects of normal game play, combat, trading, questing an
 
 h4. What can Playerbot do ?
 
-* "Check out the Awesome Features of PlayerBot!":https://github.com/playerbot/mangos/wiki/Playerbot-Features
+* "Check out the Awesome Features of Playerbot!":https://github.com/playerbot/mangos/wiki/Playerbot-Features
 
 h4. How can I get Playerbot ?
 
