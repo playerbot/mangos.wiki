@@ -1,7 +1,7 @@
 h2. Obtaining Playerbot Source Code
 
 
-Playerbot code is currently available for "MaNGOS":https://github.com/mangos/mangos/tree/master , "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master cores and "MaNGOS One":https://github.com/mangos-one/server/tree/master.
+Playerbot code is currently available for "MaNGOS":https://github.com/mangos/mangos/tree/master , "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master , "MaNGOS One":https://github.com/mangos-one/server/tree/master and "MangosR2":https://github.com/mangosR2/mangos cores.
 
 
 h3. Release Code (master branch)
@@ -20,6 +20,10 @@ This is tried and tested code (full support provided):
 
 * Currently unavailable (Please use Beta Test Code)
 
+* Playerbot for MangosR2
+
+* Currently unavailable (Please use Beta Test Code)
+
 h3. Beta Test Code (master branch)
 
 This code is generally available for testing (full support provided): 
@@ -35,6 +39,11 @@ This code is generally available for testing (full support provided):
 * Playerbot for MaNGOS One
 
 * "git://github.com/blueboy/portalone.git":https://github.com/blueboy/portalone
+
+* Playerbot for MangosR2
+
+* "git://github.com/blueboy/portalR2.git":https://github.com/blueboy/portalR2
+
 
 
 h3. Alpha Development Code
@@ -86,6 +95,12 @@ The default *local repository* will be called *server*, but you can change this 
 bc. git clone git://github.com/mangos-one/server.git <local repository>
 
 The default *local repository* will be called *server*, but you can change this to suite
+
+*ManagosR2*
+
+bc. git clone git://github.com/mangosR2/mangos.git <local repository>
+
+The default *local repository* will be called *mangos*, but you can change this to suite
 
 2. Merging relevant Playerbot Code from the links given above. It is assumed that the core code
  is either clean or contains only playerbot code, previously merged (i.e. no other third party code).
@@ -143,6 +158,19 @@ git fetch git://github.com/blueboy/portalone.git master:portalone
 git checkout portalone
 HASH=`git log --pretty=oneline | grep -m 1 '\[s1[0-9]\{3\}]' | cut -d " " -f 1`
 git diff $HASH > playerbot_one.patch</pre>
+
+Playerbot for MangosR2 (full patch)
+
+Run the following script
+
+<pre>#!/bin/bash -x
+git clone git://github.com/mangosR2/mangos.git portalR2
+cd portalR2
+git fetch git://github.com/blueboy/portalR2.git master:portalR2
+git checkout portalR2
+HASH=`git log --pretty=oneline | grep -m 1 '\[mr1[0-9]\{3\}]' | cut -d " " -f 1`
+git diff $HASH > portalR2.patch
+</pre>
 
 copy the patch created to the *local repository*
 
