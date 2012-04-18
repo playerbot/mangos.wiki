@@ -5,11 +5,11 @@ The "Playerbot Project":http://playerbot.osh.nu/ is a core modification, that su
 It lets you add additional characters from your account (normally upto 9), as bots that you control.
 The bots assist in all aspects of normal game play, combat, trading, questing and much much more....
 
-h4. What can PlayerBot do ?
+h4. What can Playerbot do ?
 
-* "Check out the Awesome Features of PlayerBot!":https://github.com/playerbot/mangos/wiki/PlayerBot-Features
+* "Check out the Awesome Features of PlayerBot!":https://github.com/playerbot/mangos/wiki/Playerbot-Features
 
-h4. How can I get PlayerBot ?
+h4. How can I get Playerbot ?
 
 * "Guide to building Playerbot":https://github.com/playerbot/mangos/wiki/Guide-to-build-Playerbot
 
