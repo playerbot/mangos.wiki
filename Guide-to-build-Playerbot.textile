@@ -131,7 +131,7 @@ git clone git://github.com/mangos/mangos.git playerbot
 cd playerbot
 git fetch git://github.com/playerbot/mangos.git master:playerbot
 git checkout playerbot
-HASH=`git log --pretty=oneline | grep -m 1 '\[1[0-9]\{4\}]' | cut -d " " -f 1`
+HASH=`git log --pretty=oneline | grep -m 1 '\[[0-9]\{5\}]' | cut -d " " -f 1`
 git diff $HASH > playerbot.patch</pre>
 
 
@@ -144,7 +144,7 @@ git clone git://github.com/mangos-zero/server.git portal_zero_patch
 cd portal_zero_patch
 git fetch git://github.com/blueboy/portalzero.git master:portalzero
 git checkout portalzero
-HASH=`git log --pretty=oneline | grep -m 1 '\[z1[0-9]\{3\}]' | cut -d " " -f 1`
+HASH=`git log --pretty=oneline | grep -m 1 '\[z[0-9]\{4\}]' | cut -d " " -f 1`
 git diff $HASH > playerbot_zero.patch</pre>
 
 Playerbot for MaNGOS One (full patch)
@@ -156,7 +156,7 @@ git clone git://github.com/mangos-one/server.git portal_one_patch
 cd portal_one_patch
 git fetch git://github.com/blueboy/portalone.git master:portalone
 git checkout portalone
-HASH=`git log --pretty=oneline | grep -m 1 '\[s1[0-9]\{3\}]' | cut -d " " -f 1`
+HASH=`git log --pretty=oneline | grep -m 1 '\[s[0-9]\{4\}]' | cut -d " " -f 1`
 git diff $HASH > playerbot_one.patch</pre>
 
 Playerbot for MangosR2 (full patch)
