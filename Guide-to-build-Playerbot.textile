@@ -168,7 +168,7 @@ git clone git://github.com/mangosR2/mangos.git portalR2
 cd portalR2
 git fetch git://github.com/blueboy/portalR2.git master:portalR2
 git checkout portalR2
-HASH=`git log --pretty=oneline | grep -m 1 '\[mr2[0-9]\{3\}]' | cut -d " " -f 1`
+HASH=`git log --pretty=oneline | grep -m 1 '\[mr[0-9]\{4\}]' | cut -d " " -f 1`
 git diff $HASH > portalR2.patch
 </pre>
 
