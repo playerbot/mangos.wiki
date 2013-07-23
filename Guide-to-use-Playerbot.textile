@@ -12,7 +12,7 @@ h2. Key:
 |*/p*|chat: PARTY|
 |*/t* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
 |*/w* <font color=red>*_BOTNAME_*</font>|chat: TELL <font color=red>*_BOTNAME_*</font>|
-|*<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject &#124; Auction &#124; Recipe>|
+|*<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject &#124; Auction &#124; Recipe &#124; Mailbox>|
 |*(<font color=orangered>shortcut</font>)*|assign *<font color=orangered>shortcut</font>* to command or sub-command|
 
 h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
@@ -59,7 +59,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*<font color=green>craft </font>(<font color=blue>s</font>)<font color=blue>melting</font>*|Shows all ore smelting recipes *^<font color=red>1</font>^<font color=green>[</font> Recipe LINK <font color=green>]</font>*, if learnt by bot|
 |*<font color=green>craft </font>(<font color=blue>t</font>)<font color=blue>ailoring</font>*|Shows all tailoring recipes *^<font color=red>1</font>^<font color=green>[</font> Recipe LINK <font color=green>]</font>*, if learnt by bot|
 |*<font color=green>drop</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to drop and destroy specified items *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
-|*<font color=green>drop </font><font color=blue>all</font>*|When bot(s) inventory becomes full, drop all my low level <font color=grey>*[GREY]*</fonts> items.|
+|*<font color=green>drop </font><font color=blue>all</font>*|When bot(s) inventory becomes full, drop all low level <font color=grey>*[GREY]*</fonts> items.|
 |*<font color=green>enchant </font>*|Lists all enchantments *^<font color=red>1</font>^<font color=green>[</font> Spell LINK <font color=green>]</font>*, learnt by the bot|
 |*<font color=green>enchant </font> ^<font color=red>1</font>^<font color=green>[</font> Spell LINK <font color=green>]</font>..*|Enchants selected tradable *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>* either equipped or in bag|
 |*(<font color=orangered>e</font>)<font color=green>quip</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Equip bot with containers, weapons, armour and trinkets from it's inventory|
@@ -83,6 +83,10 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*<font color=green>orders </font><font color=blue>combat </font><font color=brown>TANK </font>*|Order bot to tank. Best used on paladins, warriors, druids or death knights.|
 |*<font color=green>orders </font><font color=blue>combat </font><font color=brown>RESET </font>*|Resets bot combat orders, as if they'd never been given at all.|
 |*<font color=green>orders </font><font color=blue>resume</font>*|Resume combat orders to what they were before logout.|
+|*<font color=green>mail </font><font color=blue>inbox</font> ^<font color=red>1</font>^<font color=green>[</font> Mailbox LINK <font color=green>]</font>*|Lists all bot mail from selected *^<font color=red>1</font>^<font color=green>[</font> Mailbox LINK<font color=green>]</font>*. Mail is indexed by *^<font color=red>1</font>^<font color=green>[</font> Mail ID <font color=green>]</font>..*|
+|*<font color=green>mail </font><font color=blue>getcash</font> ^<font color=red>1</font>^<font color=green>[</font> Mail ID <font color=green>]</font>..*|Gets money from all selected *^<font color=red>1</font>^<font color=green>[</font> Mail ID <font color=green>]</font>..*|
+|*<font color=green>mail </font><font color=blue>getitem</font> ^<font color=red>1</font>^<font color=green>[</font> Mail ID <font color=green>]</font>..*|Gets items from all selected *^<font color=red>1</font>^<font color=green>[</font> Mail ID <font color=green>]</font>..*|
+|*<font color=green>mail </font><font color=blue>delete</font> ^<font color=red>1</font>^<font color=green>[</font> Mail ID <font color=green>]</font>..*|Deletes all selected *^<font color=red>1</font>^<font color=green>[</font> Mail ID <font color=green>]</font>..*|
 |*<font color=green>pet</font> <font color=blue>abandon</font>*|Abandons active hunter pet.|
 |*<font color=green>pet</font><font color=blue> tame </font><font color=brown> _TARGET_</font>*|Tame selected creature, if bot has 'tame beast' spell in spellbook|
 |*<font color=green>pet</font> <font color=blue>spells</font>*|Shows spells known to bot's pet. Autocast spells will be shown in green|
@@ -103,8 +107,8 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*<font color=green>quest</font> (<font color=blue>r</font>)<font color=blue>eport</font>*|Reports all items, creatures or gameobjects the bot(s)need to finish quests|
 |*<font color=green>quest</font> (<font color=blue>l</font>)<font color=blue>ist</font>*|Orders bot(s) to seek out questgiver and show new available *^<font color=red>1</font>^<font color=green>[</font> Quest LINK <font color=green>]</font>..*|
 |*<font color=green>quest</font> (<font color=blue>c</font>)<font color=blue>omplete</font> ^<font color=red>1</font>^<font color=green>[</font> Quest LINK <font color=green>]</font>*|Autocompletes (GM Approved) quests, available in database|
-|*<font color=green>repair</font>*|Order bot(s) to seek out armourer closeby and repair all damaged items equipped, or in bags|
 |*<font color=green>repair</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out armourer closeby and repair selected *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*<font color=green>repair </font><font color=blue>all</font>*|Order bot(s) to seek out armourer closeby and repair all damaged items equipped, or in bags|
 |*<font color=green>reset</font>*|Reset states, orders and loot list|
 |*(<font color=orangered>s</font>)<font color=green>ell</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out vendor closeby and sell *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
 |*(<font color=orangered>s</font>)<font color=green>ell </font></font><font color=blue>all</font>*|One off sale (command does not persist) of all low level white items.|
@@ -126,6 +130,8 @@ h3. Additional Bot Commands: Playerbot for MaNGOS
 |*<font color=green>talent</font>*|Lists bot(s) *^<font color=red>1</font>^<font color=green>[</font> Talent LINK <font color=green>]</font>..* & *^<font color=red>1</font>^<font color=green>[</font> Glyph LINK <font color=green>]</font>..*, unspent talent points & cost to reset all talents|
 |*<font color=green>talent</font> <font color=blue>learn</font> ^<font color=red>1</font>^<font color=green>[</font> Talent LINK <font color=green>]</font>..*|Learn selected talent for bot *[Inspect->Talent]* tab or *^<font color=red>1</font>^<font color=green>[</font> Talent LINK <font color=green>]</font>..*|
 |*<font color=green>talent</font> <font color=blue>reset</font>*|Order bot to seek out class trainer closeby and reset all talents *^<font color=red>2</font>^*|
+|*<font color=green>talent</font> <font color=blue>spec</font>*|Lists all talent specs bot(s) can use (Indexed numerically #).|
+|*<font color=green>talent</font> <font color=blue>spec #</font>*|bot(s) will follow this talent spec.|
 
 *^<font color=red>1</font>^* To select *<font color=green>[</font>* _name_ *LINK <font color=green>]</font>, &#60;Hold Shift Key&#62;&#60;Left Mouse Click On Link&#62;*.
 *^<font color=red>2</font>^* Tax increases per bot, each time talents are reset.
