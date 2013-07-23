@@ -15,13 +15,18 @@ h2. Key:
 |*<font color=green>[</font>* _name_ *LINK <font color=green>]</font>*|_name_ = <Spell &#124; Item &#124; Quest &#124; Training &#124; Profession &#124; Gameobject &#124; Auction &#124; Recipe &#124; Mailbox>|
 |*(<font color=orangered>shortcut</font>)*|assign *<font color=orangered>shortcut</font>* to command or sub-command|
 
-h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
+h3. Available Bot Commands: Playerbot support for MaNGOS, Cmangos & mangosR2
 
 *SAY* commands:
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*.bot add* <font color=red>*_BOTNAME_*</font>|add character to world|
 |*.bot remove* <font color=red>*_BOTNAME_*</font>|remove character from world|
+
+h4. Currrently only used with the follow playerbot code: portalzero & portalclassic
+(All other code uses the new revised 'orders combat' command to set bot roles)
+
+|_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*.bot < co &#124; combatorder >* <font color=red>*_BOTNAME_*</font> <TANK &#124; HEAL &#124; ASSIST <font color=blue>*_FRIEND_*</font> &#124; PROTECT <font color=blue>*_FRIEND_*</font>>|assign bot role|
 
 *MACRO* commands:
@@ -31,6 +36,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*/uninvite* <font color=red>*_BOTNAME_*</font>|bot will auto accept party uninvite|
 
 *TELL/PARTY* commands:
+(Please refer to playerbot online help. Some commands may not be available for certain cores)
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*<font color=green>assist <font color=brown> _TARGET_</font></font>*|bots(s) assist the character(s) listed, attacking as they attack.|
