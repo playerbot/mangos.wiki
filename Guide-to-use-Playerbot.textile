@@ -59,6 +59,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*<font color=green>craft </font>(<font color=blue>s</font>)<font color=blue>melting</font>*|Shows all ore smelting recipes *^<font color=red>1</font>^<font color=green>[</font> Recipe LINK <font color=green>]</font>*, if learnt by bot|
 |*<font color=green>craft </font>(<font color=blue>t</font>)<font color=blue>ailoring</font>*|Shows all tailoring recipes *^<font color=red>1</font>^<font color=green>[</font> Recipe LINK <font color=green>]</font>*, if learnt by bot|
 |*<font color=green>drop</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to drop and destroy specified items *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*<font color=green>drop </font><font color=blue>all</font>*|When bot(s) inventory becomes full, drop all my low level <font color=grey>*[GREY]*</fonts> items.|
 |*<font color=green>enchant </font>*|Lists all enchantments *^<font color=red>1</font>^<font color=green>[</font> Spell LINK <font color=green>]</font>*, learnt by the bot|
 |*<font color=green>enchant </font> ^<font color=red>1</font>^<font color=green>[</font> Spell LINK <font color=green>]</font>..*|Enchants selected tradable *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>* either equipped or in bag|
 |*(<font color=orangered>e</font>)<font color=green>quip</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Equip bot with containers, weapons, armour and trinkets from it's inventory|
@@ -82,6 +83,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*<font color=green>orders </font><font color=blue>combat </font><font color=brown>TANK </font>*|Order bot to tank. Best used on paladins, warriors, druids or death knights.|
 |*<font color=green>orders </font><font color=blue>combat </font><font color=brown>RESET </font>*|Resets bot combat orders, as if they'd never been given at all.|
 |*<font color=green>orders </font><font color=blue>resume</font>*|Resume combat orders to what they were before logout.|
+|*<font color=green>pet</font> <font color=blue>abandon</font>*|Abandons active hunter pet.|
 |*<font color=green>pet</font><font color=blue> tame </font><font color=brown> _TARGET_</font>*|Tame selected creature, if bot has 'tame beast' spell in spellbook|
 |*<font color=green>pet</font> <font color=blue>spells</font>*|Shows spells known to bot's pet. Autocast spells will be shown in green|
 |*<font color=green>pet</font> <font color=blue>cast</font> <font color=orange>SPELL</font>*|*<font color=orange>SPELL</font> = <SPELLID &#124; SPELLNAME &#124; ^<font color=red>1</font>^<font color=green>[</font> Spell LINK <font color=green>]</font>>*|
@@ -105,6 +107,7 @@ h3. Available Bot Commands: Playerbot for MaNGOS & Playerbot for MaNGOS Zero
 |*<font color=green>repair</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out armourer closeby and repair selected *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
 |*<font color=green>reset</font>*|Reset states, orders and loot list|
 |*(<font color=orangered>s</font>)<font color=green>ell</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Order bot to seek out vendor closeby and sell *^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|
+|*(<font color=orangered>s</font>)<font color=green>ell </font></font><font color=blue>all</font>*|One off sale (command does not persist) of all low level white items.|
 |*<font color=green>skill</font>*|lists bot(s) *^<font color=red>1</font>^<font color=green>[</font> Profession LINK <font color=green>]</font>..* primary professions and weapon skills|
 |*<font color=green>skill</font> (<font color=blue>l</font>)<font color=blue>earn</font>*|Order bot(s) to seek out trainer closeby and list available *^<font color=red>1</font>^<font color=green>[</font> Training LINK <font color=green>]</font>..*|
 |*<font color=green>skill</font> <font color=blue>(<font color=blue>l</font>)earn</font> ^<font color=red>1</font>^<font color=green>[</font> Training LINK <font color=green>]</font>..*|Order bot to seek out trainer closeby and learn *^<font color=red>1</font>^<font color=green>[</font> Training LINK <font color=green>]</font>..*|
