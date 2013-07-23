@@ -24,7 +24,7 @@ h3. Available Bot Commands: Playerbot support for MaNGOS, Cmangos & mangosR2
 |*.bot remove* <font color=red>*_BOTNAME_*</font>|remove character from world|
 
 h4. Currrently only used with the follow playerbot code: portalzero & portalclassic
-(All other code uses the new revised 'orders combat' command to set bot roles)
+(All other code uses the new revised 'orders combat' command, to set bot roles)
 
 |_.<font color=grey>SYNTAX</font>|_.<font color=grey>DESCRIPTION</font>|
 |*.bot < co &#124; combatorder >* <font color=red>*_BOTNAME_*</font> <TANK &#124; HEAL &#124; ASSIST <font color=blue>*_FRIEND_*</font> &#124; PROTECT <font color=blue>*_FRIEND_*</font>>|assign bot role|
