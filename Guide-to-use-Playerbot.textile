@@ -125,6 +125,7 @@ h4. Currrently only used with the follow playerbot code: portalzero & portalclas
 |*<font color=green>spells</font>*|Shows all spells known to bot(s)|
 |*<font color=green>stats</font>*|Shows bot(s) available money, free inventory space and estimated item repair costs|
 |*<font color=green>stay</font>*|Order bot(s) to stand and not follow the player|
+|*<font color=green>summon</font>*|Teleport bot(s) near the player|
 |*<font color=green>survey</font>*|Shows all available *^<font color=red>1</font>^<font color=green>[</font> Gameobject LINK <font color=green>]</font>..*, within a local perimeter around the bot|
 |*<font color=green>use</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>..*|Use item (e.g food, drink, etc)|
 |*<font color=green>use</font> ^<font color=red>1</font>^<font color=green>[</font> Item LINK <font color=green>]</font>* <font color=brown>*_TARGET_*</font>|Use item on <font color=brown>*_TARGET_*</font> (e.g quest item)|
