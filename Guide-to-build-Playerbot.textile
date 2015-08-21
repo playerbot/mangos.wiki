@@ -134,7 +134,7 @@ Already up-to-date.</pre>
 h3. Prepared Patch Method
 
 
-Playerbot(blueboy/portal) for CMaNGOS-WotLK (full patch)
+*Playerbot(blueboy/portal) for CMaNGOS-WotLK (full patch)*
 
 Run the following script
 
@@ -147,7 +147,7 @@ HASH=`git log --pretty=oneline | grep -m 1 '\[[0-9]\{5\}]' | cut -d " " -f 1`
 git diff $HASH > playerbot.patch</pre>
 
 
-Playerbot for CMaNGOS-TBC(blueboy/portal) (full patch)
+*Playerbot for CMaNGOS-TBC(blueboy/portal) (full patch)*
 
 Run the following script
 
@@ -160,7 +160,7 @@ HASH=`git log --pretty=oneline | grep -m 1 '\[[0-9]\{5\}]' | cut -d " " -f 1`
 git diff $HASH > playerbot-tbc.patch</pre>
 
 
-Playerbot(blueboy/portal) for CMaNGOS-Classic (full patch)
+*Playerbot(blueboy/portal) for CMaNGOS-Classic (full patch)*
 
 Run the following script
 
