@@ -1,12 +1,23 @@
-h2. Obtaining Playerbot Source Code
+h2. Obtaining Playerbot Source Code(including blueboy/portal)
 
 
-Playerbot code is currently available for "MaNGOS":https://github.com/mangos/mangos/tree/master , "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master , "MaNGOS One":https://github.com/mangos-one/server/tree/master and "MangosR2":https://github.com/mangosR2/mangos cores.
+Playerbot code is currently available for "MaNGOS":https://github.com/mangos/mangos/tree/master , "MaNGOS Zero":https://github.com/mangos-zero/server/tree/master , "MaNGOS One":https://github.com/mangos-one/server/tree/master "MangosR2":https://github.com/mangosR2/mangos , "CMaNGOS-WotLK":https://github.com/cmangos/mangos-wotlk , "CMaNGOS-TBC":https://github.com/cmangos/mangos-tbc , and "CMaNGOS-Classic":https://github.com/cmangos/mangos-classic cores.
 
 
 h3. Release Code (master branch)
 
 This is tried and tested code (full support provided):
+* Playerbot(blueboy/portal) for CMaNGOS-WotLK
+
+* "git://github.com/blueboy/portal.git":https://github.com/blueboy/portal
+
+* Playerbot(blueboy/portal) for CMaNGOS-TBC
+
+* "git://github.com/blueboy/portaltbc.git":https://github.com/blueboy/portaltbc
+
+* Playerbot(blueboy/portal) for CMaNGOS-Classic
+
+* "git://github.com/blueboy/portalclassic.git":https://github.com/blueboy/portalclassic
 
 * Playerbot for MaNGOS
 
@@ -121,6 +132,46 @@ Already up-to-date.</pre>
 
 
 h3. Prepared Patch Method
+
+
+Playerbot(blueboy/portal) for CMaNGOS-WotLK (full patch)
+
+Run the following script
+
+<pre>#!/bin/bash -x
+git clone git://github.com/cmangos/mangos-wotlk.git mangos
+cd mangos
+git fetch git://github.com/blueboy/portal.git master:portal
+git checkout portal
+HASH=`git log --pretty=oneline | grep -m 1 '\[[0-9]\{5\}]' | cut -d " " -f 1`
+git diff $HASH > playerbot.patch</pre>
+
+
+Playerbot for CMaNGOS-TBC(blueboy/portal) (full patch)
+
+Run the following script
+
+<pre>#!/bin/bash -x
+git clone git://github.com/cmangos/mangos-tbc.git mangos
+cd mangos
+git fetch git://github.com/blueboy/portaltbc.git master:portaltbc
+git checkout portaltbc
+HASH=`git log --pretty=oneline | grep -m 1 '\[[0-9]\{5\}]' | cut -d " " -f 1`
+git diff $HASH > playerbot-tbc.patch</pre>
+
+
+Playerbot(blueboy/portal) for CMaNGOS-Classic (full patch)
+
+Run the following script
+
+<pre>#!/bin/bash -x
+git clone git://github.com/cmangos/mangos-classic.git mangos
+cd mangos
+git fetch git://github.com/blueboy/portalclassic.git master:portalclassic
+git checkout portalclassic
+HASH=`git log --pretty=oneline | grep -m 1 '\[[0-9]\{5\}]' | cut -d " " -f 1`
+git diff $HASH > playerbot-classic.patch</pre>
+
 
 Playerbot for MaNGOS (full patch)
 
